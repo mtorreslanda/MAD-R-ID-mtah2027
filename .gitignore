@@ -1,0 +1,14 @@
+# The match data is licensed for the competition only: never commit it or anything derived from it.
+data/
+data_external/
+cache/
+*.csv
+*.mp4
+*.npz
+*.xml
+*.txt
+!requirements.txt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
