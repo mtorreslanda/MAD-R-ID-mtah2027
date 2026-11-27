@@ -8,6 +8,9 @@ cache/
 *.xml
 *.txt
 !requirements.txt
+!requirements-demo.txt
+!media/*.mp4
+demo_out/
 __pycache__/
 *.py[cod]
 .venv/
